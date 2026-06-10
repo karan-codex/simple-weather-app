@@ -28,7 +28,7 @@ A simple Weather App built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-🔗  [View Live Weather](Live demo will be added after deployment.)
+🔗  [View Live Weather](https://karan-codex.github.io/simple-weather-app/)
 
 ## Project Structure
 
@@ -41,6 +41,8 @@ weather-app/
 ├── script.js
 
 ├── README.md
+
+├── LICENSE
 
 └── images/
 
